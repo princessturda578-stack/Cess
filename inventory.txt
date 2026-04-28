@@ -1,0 +1,1 @@
+Product: hakdog, Price:  90.00, Category: Budget, Stock: 0, Stock Status: LOW STOCK - Reorder needed
